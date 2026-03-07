@@ -34,7 +34,7 @@
 - 🏭 **5+ years** of industrial experience in full-stack development  
 - 🎓 Active researcher in mobile application development and security
 - 💬 Ask me about **Mobile Development, Full Stack, Security & Cross-Platform Solutions**
-- 📫 Reach me at: **vishal@outlook.com**
+- 📫 Reach me at: **vishalamc@gmail.com**
 - ⚡ Fun fact: **I turn coffee into code and students into developers!**
 
 <br clear="right"/>
